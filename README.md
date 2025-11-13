@@ -1,3 +1,5 @@
+# yaakuro's a nerd who loves unreal engine... :)
+
 # 3p-package-source repo
 
 This is where the "sources" (ie, build scripts which make packages) for the O3DE package system are located.
